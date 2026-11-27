@@ -1,4 +1,4 @@
-# UIRTOS v0.2
+# UIRTOS
 **User Intuitive Real-Time Operating System**
 
 A small, readable 32-bit hobby operating system written in C and assembly.
